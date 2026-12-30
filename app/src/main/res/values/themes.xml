@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.WidgetAndroid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_splash_bg</item>
+        <item name="android:statusBarColor">#0B1120</item>
+        <item name="android:navigationBarColor">#0B1120</item>
+    </style>
+
+    <style name="Theme.WidgetAndroid" parent="Base.Theme.WidgetAndroid" />
+</resources>

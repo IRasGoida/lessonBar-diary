@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="homework_photos" path="homework_photos/" />
+    <files-path name="homework_files" path="homework_files/" />
+    <cache-path name="camera_cache" path="camera_cache/" />
+</paths>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Тёмная подложка циферблата -->
+    <path
+        android:fillAlpha="0.85"
+        android:fillColor="#0F172A"
+        android:pathData="M54,29 A25,25 0 1,1 53.99,29 Z" />
+
+    <!-- Фоновое кольцо прогресса -->
+    <path
+        android:pathData="M54,29 A25,25 0 1,1 53.99,29 Z"
+        android:strokeColor="#26354D"
+        android:strokeWidth="5.2" />
+
+    <!-- Активная дуга таймера -->
+    <path
+        android:pathData="M54,29 A25,25 0 1,1 32.35,66.5"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="78"
+                android:endY="76"
+                android:startX="32"
+                android:startY="28"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0" />
+                <item android:color="#818CF8" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Часовая стрелка -->
+    <path
+        android:pathData="M54,54 L44,47"
+        android:strokeColor="#CBD5E1"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+
+    <!-- Минутная стрелка -->
+    <path
+        android:pathData="M54,54 L64,41"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+</vector>
